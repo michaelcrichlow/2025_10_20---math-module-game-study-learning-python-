@@ -22,7 +22,7 @@ MATH_CONSTANTS = {
     "cbrt": "(function) Return the cube root of x.",
     "ceil": "(function) Return the ceiling of x as an Integral.",
     "comb": "(function) Number of ways to choose k items from n items without repetition and without order.",
-    "copysign": "(function) Return a float with the magnitude (absolute value) of x but the sign of y.",
+    "copysign": "(function) Given (x, y) returns the maginude of x with the sign of y (as a float).",
     "cos": "(function) Return the cosine of x (measured in radians).",
     "cosh": "(function) Return the hyperbolic cosine of x.", 
 
@@ -41,13 +41,13 @@ MATH_CONSTANTS = {
     "floor":"(function) Return the floor of x as an Integral.",
     "fma":"(function)Fused multiply-add operation. Compute (x * y) + z with a single round.",
     "fmod":"(function) Return fmod(x, y), according to platform C. x % y may differ.",
-    "frexp":"(function) Return the mantissa and exponent of x, as pair (m, e).",
+    "frexp":"(function) Decomposes a floating-point number into its mantissa and exponent, based on the formula: number = mantissa * 2**exponent. Returns it as the tuple (m, e) where m is a float and e is an integer.",
     "fsum":"(function) Return an accurate floating-point sum of values in the iterable seq.",
 
     # The G, H and Is
     "gamma":"(function) Gamma function at x.",
     "gcd":"(function) Greatest Common Divisor.",
-    "hypot":"(function) Multidimensional Euclidean distance from the origin to a point.",
+    "hypot":"(function) Returns the Euclidean norm (as a float). The Euclidian norm is the distance from the origin to the coordinates given.",
     "isclose":"(function) Determine whether two floating-point numbers are close in value.",
     "isfinite":"(function) Return True if x is neither an infinity nor a NaN, and False otherwise.",
     "isinf":"(function) Return True if x is a positive or negative infinity, and False otherwise",
@@ -58,13 +58,13 @@ MATH_CONSTANTS = {
     "lcm":"(function) Least Common Multiple.",
     "ldexp":"(function) Return x * (2**i). This is essentially the inverse of frexp().",
     "lgamma":"(function) Natural logarithm of absolute value of Gamma function at x.",
-    "log":"(function) Return the logarithm of x to the given base.",
+    "log":"(function) Return the logarithm of x (to the given base).",
     "log10":"(function) Return the base 10 logarithm of x.",
-    "log1p":"(function) Return the natural logarithm of 1+x (base e).",
+    "log1p":"(function) Returns the natural logarithm of 1 + x, where x is the input argument. This function is particularly useful for achieving higher numerical precision when x is very small (close to zero).",
     "log2":"(function) Return the base 2 logarithm of x.",
 
     # The M, N and Ps
-    "modf":"(function) Return the fractional and integer parts of x. Both results carry the sign of x and are floats.",
+    "modf":"(function) Return the fractional and integer parts of x as a two-item tuple as floats (fractional_part, integer_part).",
     "nextafter":"(function) Return the floating-point value the given number of steps after x towards y.",
     "perm":"(function) Number of ways to choose k items from n items without repetition and with order.",
     "pow":"(function) Return x**y (x to the power of y).",
@@ -72,7 +72,7 @@ MATH_CONSTANTS = {
 
     # R and S
     "radians":"(function) Convert angle x from degrees to radians.",
-    "remainder":"(function) Difference between x and the closest integer multiple of y.",
+    "remainder":"(function) Given (x, y) returns the remainder of dividing x by y (as a float).",
     "sin":"(function) Return the sine of x (measured in radians).",
     "sinh":"(function) Return the hyperbolic sine of x.",
     "sqrt":"(function) Return the square root of x.",
@@ -84,6 +84,7 @@ MATH_CONSTANTS = {
     "trunc":"(function) Truncates the Real x to the nearest Integral toward 0. Only works on integers and floats (unilke int() which works on strings and boolean as well).",
     "ulp":"(function) Stands for “Unit in the Last Place”. Returns the value of the least significant bit of the float x.",
 }
+math.remainder
 
 
 
